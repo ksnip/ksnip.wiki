@@ -25,11 +25,11 @@ After submitting your request, you should see following page with the client-id 
 
 ![Imgur Client-id and client-secret](http://imgur.com/8alfbpK.png)
 
-Now let's hop to ksnip and open the settings window by selecting `Options -> Settings`, and when it's open, select `Imgur Uploader` on the left side in the list view. Here you see three text boxes of which the first two are of interest for us. Enter the client-id and client-secret in the appropriate window after which the "Get PIN" button should become available, click on it:
+Now let's hop to ksnip and open the settings window by selecting `Options -> Settings`, and when it's open, select `Imgur Uploader` on the left side in the list view. Here you see three text boxes of which the first two are of interest for us. Enter the client-id and client-secret in the appropriate window after which the `Get PIN` button should become available, click on it:
 
 ![Ksnip settings](http://imgur.com/aml5ikt.png)
 
-Clicking on "Get PIN" opens up the authorization page on imgur for your account, here you need to allow ksnip to access your account. 
+Clicking on `Get PIN` opens up the authorization page on imgur for your account, here you need to allow ksnip to access your account. 
 
 ![Imgur Authorization ](http://imgur.com/VQ5COt8.png)
 
@@ -37,12 +37,12 @@ If you click here on allow you will get a one-time PIN that you need to copy:
 
 ![One-time PIN](http://imgur.com/nMqom3n.png)
 
-Now with the copied PIN, let's go back to ksnip, we're almost done. Open the settings windiow in case it was closed meanwhile `Options -> Settings`, past the PIN in the appropriate window, the "Get Token" button should become available, click on it to request a token:
+Now with the copied PIN, let's go back to ksnip, we're almost done. Open the settings window in case it was closed meanwhile `Options -> Settings`, past the PIN in the appropriate window, the `Get Token` button should become available, click on it to request a token:
 
 ![Ksnip settings, pin](http://imgur.com/fiWHica.png) 
 
-After you have clicked "Get Token" the PIN Text box should be cleared and your Imgur Username should appear next to the username label, if yes, you're done and good to go. 
+After you have clicked `Get Token` the PIN Text box should be cleared and your Imgur Username should appear next to the username label, if yes, you're done and good to go. 
 
 ![Setting up ksnip done](http://i.imgur.com/XT6nwnd.png)
 
-All future updates will go to your account expect if you select `Force anonymous upload` in the `Imgur Uploader` settings, in which case all images will be uploaded anonymously. 
+All future uploads will go to your account expect if you select `Force anonymous upload` in the `Imgur Uploader` settings, in which case all images will be uploaded anonymously. 

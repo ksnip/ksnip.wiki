@@ -1,17 +1,3 @@
-Welcome to the ksnip wiki!
-
-**Drawing straight lines**  
-Straight lines can be draw by holding the `shift key`, clicking and pulling (dragging) lines:
- 
-![Straight lines](http://i.imgur.com/2yWVZ4K.png)
-
-
-
-**Cropping Image**  
-Crop function is available from `Edit -> Crop` or by using the shortcut `shift + C`. The crop function can be closed by pressing `Esc` and the crop selection can be confirmed by pressing `Enter`. 
-
-![Crop Image](http://i.imgur.com/hOsXxdx.png)
-
 **Uploading to Imgur**  
 Ksnip provides the option to upload images to the file hosting site imgur.com. By default you can upload images in anonymous mode by selecting `File -> Upload`. When the upload was successful the image on imgur.com will be opened in the default browser. 
 

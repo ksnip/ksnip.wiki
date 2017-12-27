@@ -1,8 +1,8 @@
 ## Ksnip Wiki Page ##
 
-Welcome to the ksnip Wiki page. 
+#### Welcome to the ksnip Wiki page. ####
 
-Content on this wiki Page:
+Content on this Wiki Page:
 1. [Binaries](https://github.com/DamirPorobic/ksnip/wiki/Binaries)  
 Information related to installing ksnip via Binaries, like how to add a GPG key to your RPM Database.
 

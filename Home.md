@@ -5,7 +5,7 @@
 #### ! This wiki page is not up to date. Contribution are welcome ! ####
 
 Content on this Wiki Page:
-1. [Command Line](https://github.com/ksnip/ksnip/wiki/Command-Line-Options)  
+1. [Command Line](https://github.com/ksnip/ksnip/wiki/Command-Line)  
 How-To use ksnip via command line
 
 2. [Imgur Uploader](https://github.com/ksnip/ksnip/wiki/Imgur-Uploader)  

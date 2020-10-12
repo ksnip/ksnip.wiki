@@ -2,7 +2,7 @@
 
 #### Welcome to the ksnip Wiki page. ####
 
-#### ! This wiki page is not up to date. Contribution are welcome ! ####
+#### ! Contribution are welcome ! ####
 
 Content on this Wiki Page:
 1. [Command Line](https://github.com/ksnip/ksnip/wiki/Command-Line)  

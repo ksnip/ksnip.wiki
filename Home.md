@@ -11,3 +11,6 @@ How-To use ksnip via command line
 2. [Imgur Uploader](https://github.com/ksnip/ksnip/wiki/Imgur-Uploader)  
 A How-To setup ksnip to upload images to Imgur in user mode.
 
+3. [Desktop Integration](https://github.com/ksnip/ksnip/wiki/Desktop-Integration)  
+Improve Desktop Integration
+

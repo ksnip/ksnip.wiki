@@ -16,3 +16,6 @@ How to improve Desktop Integration.
 
 4. [Installing ksnip from source](https://github.com/ksnip/ksnip/wiki/Installing-ksnip-from-source)  
 How to install ksnip from source on different OS and Distros.
+
+5. [Release Steps (for maintainers)](https://github.com/ksnip/ksnip/wiki/Release-Steps-(for-maintainers))  
+Steps that need to be done when creating a new release.

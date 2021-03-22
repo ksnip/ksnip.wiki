@@ -22,5 +22,6 @@ Following steps need to be done for a release:
     * [OpenDesktop](https://www.opendesktop.org/p/1156408/)
     * [SourceForge](https://sourceforge.net/projects/ksnip/)
 10. Move release to stable on snapcraft page [SnapStore](https://snapcraft.io/ksnip).
+11. Update [org.ksnip.ksnip.yaml](https://github.com/flathub/org.ksnip.ksnip/blob/master/org.ksnip.ksnip.yaml) used for building flatpak.
 
 

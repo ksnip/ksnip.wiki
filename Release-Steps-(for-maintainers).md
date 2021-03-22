@@ -8,7 +8,7 @@ Following steps need to be done for a release:
     * Ensure correct version in `README.md` set.
     * Ensure correct version in root `CMakeList.txt` set.
 3. Ensure `org.ksnip.ksnip.appdata.xml` has a Changelog entry for the release with all fixed issues. Here it's important to also update the date as the latest date is used for picking the correct version. 
-4. Ensure the correct version is show in the `README.md` file.
+4. Ensure the correct version is set in the `README.md` file.
 5. Ensure correct versions in root `CMakeList.txt` set.
     * For ksnip.
     * For kImageAnnotator.

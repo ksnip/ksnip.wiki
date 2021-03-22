@@ -2,7 +2,11 @@
 Following steps need to be done for a release:
 
 1. Ensure kColorPicker is tagged (optional).
+    * Ensure correct version in Readme set.
+    * Ensure correct version in root CMakeList.txt set.
 2. Ensure kImageAnnotator is tagged (optional).
+    * Ensure correct version in Readme set.
+    * Ensure correct version in root CMakeList.txt set.
 3. Ensure `org.ksnip.ksnip.appdata.xml` has a Changelog entry for the release with all fixed issues. Here it's important to also update the date as the latest date is used for picking the correct version. 
 4. Ensure the correct version is show in the Readme file.
 5. Tag ksnip, push the tag and make sure the package is build.

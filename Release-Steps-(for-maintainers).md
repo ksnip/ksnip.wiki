@@ -14,8 +14,9 @@ Following steps need to be done for a release:
     * For kImageAnnotator.
     * For kColorPicker.
 6. Tag ksnip, push the tag and make sure the package is build.
-7. Update the [GitHub Release Page](https://github.com/ksnip/ksnip/releases) entry, the name should be the same as the tag and the changelogs should be in the notes.
-8. Update the ksnip pages on following pages:
+7. Set specific kImageAnnotator and kColorPicker version for snap in `snapcraft.yaml`.
+8. Update the [GitHub Release Page](https://github.com/ksnip/ksnip/releases) entry, the name should be the same as the tag and the changelogs should be in the notes.
+9. Update the ksnip pages on following pages:
     * [AlternativeTo](https://alternativeto.net/software/ksnip/)
     * [OpenDesktop](https://www.opendesktop.org/p/1156408/)
     * [SourceForge](https://sourceforge.net/projects/ksnip/)

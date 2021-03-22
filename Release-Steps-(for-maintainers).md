@@ -21,4 +21,6 @@ Following steps need to be done for a release:
     * [AlternativeTo](https://alternativeto.net/software/ksnip/)
     * [OpenDesktop](https://www.opendesktop.org/p/1156408/)
     * [SourceForge](https://sourceforge.net/projects/ksnip/)
+10. Move release to stable on snapcraft page [SnapStore](https://snapcraft.io/ksnip).
+
 

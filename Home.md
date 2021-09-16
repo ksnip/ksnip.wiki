@@ -1,8 +1,8 @@
 ## ksnip Wiki Page ##
 
-#### Welcome to the ksnip Wiki page. ####
+**Welcome to the ksnip Wiki page.**
 
-#### ! Contribution are welcome ! ####
+**! Contribution are welcome !**
 
 Content on this Wiki Page:
 1. [Command Line](https://github.com/ksnip/ksnip/wiki/Command-Line)  

@@ -8,6 +8,9 @@ Cloning and build is same for all systems, the only difference is the installati
 #### Ubuntu
 `$ sudo apt-get install build-essential git cmake qtbase5-dev libqt5svg5-dev qttools5-dev extra-cmake-modules libqt5x11extras5-dev libxcb-xfixes0-dev`  
 
+#### Fedora
+`$ sudo dnf install gcc gcc-c++ git cmake qt5-qtbase-devel qt5-qtsvg-devel qt5-linguist extra-cmake-modules qt5-qtx11extras-devel`  
+
 #### Following steps are the same for every install
 `$ cd ~`  
 `$ mkdir projects && cd projects`  

@@ -11,6 +11,9 @@ Cloning and build is same for all systems, the only difference is the installati
 #### Fedora
 `$ sudo dnf install gcc gcc-c++ git cmake qt5-qtbase-devel qt5-qtsvg-devel qt5-linguist extra-cmake-modules qt5-qtx11extras-devel`  
 
+#### Manjaro
+`$ sudo pacman -Sy base-devel cmake git`
+
 #### Following steps are the same for every install
 `$ cd ~`  
 `$ mkdir projects && cd projects`  

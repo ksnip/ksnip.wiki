@@ -15,8 +15,8 @@ Cloning and build is same for all systems, the only difference is the installati
 `$ sudo pacman -Sy base-devel cmake git extra-cmake-modules libqt5-qtx11extras-devel`
 
 #### OpenSUSE
-`$ sudo zypper install -t pattern devel_basis`
-`$ sudo zypper install cmake libqt5-qtbase-devel libqt5-qtsvg-devel libqt5-linguist-devel extra-cmake-modules`
+`$ sudo zypper install -t pattern devel_basis`  
+`$ sudo zypper install cmake libqt5-qtbase-devel libqt5-qtsvg-devel libqt5-linguist-devel extra-cmake-modules`  
 
 #### Following steps are the same for every install
 `$ cd ~`  

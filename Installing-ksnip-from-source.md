@@ -14,6 +14,9 @@ Cloning and build is same for all systems, the only difference is the installati
 #### Manjaro
 `$ sudo pacman -Sy base-devel cmake git extra-cmake-modules`
 
+#### OpenSUSE
+`$ sudo zypper info -t pattern devel_basis`
+
 #### Following steps are the same for every install
 `$ cd ~`  
 `$ mkdir projects && cd projects`  
